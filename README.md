@@ -26,7 +26,7 @@
 gradle assembleDebug
 ```
 
-或在 Android Studio 中打开项目后直接运行 `app`。
+或在 Android Studio 中打开项目后直接运行 `app`。CI 使用 Temurin JDK 17 和 Gradle 8.10.2 构建 Debug APK。
 
 ## 权限
 
